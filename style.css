@@ -1,0 +1,234 @@
+header{
+position: fixed;
+top:0.01cm;
+    background-color: blueviolet;
+    color:white;
+    height: 150px;
+    font-size:20px;
+    width: 35cm;  
+}
+.image{
+    border: none;
+    float: left;
+    width: 95px;
+    height: 95px;
+    margin-left: 1cm;
+    margin-top: 1cm;
+    border-radius:50px;
+}
+
+
+a{
+text-decoration: none;
+color: white;
+margin-top:2cm;
+}
+h4{
+    color: indigo;
+    font-size: 28px;
+}
+h4:hover{
+    color: blueviolet;
+}
+.navbar{
+align-items: right;
+margin-left: 90px;
+text-decoration: none;
+color: white;
+font-size: 20px;
+float: right;
+margin-top:2cm;
+
+}
+a:hover{
+    text-decoration: underline;
+    color: yellow;
+}
+
+.ab{
+    display: flex;
+    width: 3cm;
+    height: 3cm;
+    gap: 2cm;
+}
+
+.gs{
+    font-size: 60px;
+    color: indigo;
+    margin-top: 1.4cm;
+    color:wheat;
+    position: sticky;
+}
+footer{
+position: absolute;
+top:30cm;
+    background-color:indigo;
+    font-size:19px;
+    color:white;
+    width:35cm;
+}
+.im{
+    margin-top:1cm;
+    margin-left:1.5cm;
+    border:3px solid yellow;
+    display:flex;
+      width: 8cm;
+       height:8cm;  
+}
+.ima{
+  margin-top:1cm;
+    margin-left:1.5cm;
+    border:3px solid yellow;
+    display:flex;
+      width: 6cm;
+       height:5cm;  
+  
+}
+h1
+{
+    
+    background: linear-gradient(YELLOW,blue);
+     background-clip: text;
+    color: transparent;
+    font-size: 80px;
+    margin-left: 3cm;
+    margin-top: 6cm;
+}
+h2{
+ margin-top: -0.3cm;
+    background: linear-gradient(blue,gold);
+     background-clip: text;
+    color: transparent;
+    font-size: 80px;  
+    margin-left: 2cm; 
+}
+
+.co{
+    margin-top:1cm;
+  border:3px solid blue;
+    display:flex;
+    height:8cm;  
+    width:17cm;
+    box-shadow:0px 0px 15px indigo;
+    margin-left:1.5cm;
+}
+.div{
+    color:indigo;
+    font-size:30px;
+
+}
+.divv{
+    border:3px solid green;
+        box-shadow:0px 0px 18px black;
+        width:30cm;
+        margin-top: 8cm;
+            margin-left:1.5cm;
+            height: 10cm;
+            margin-bottom: 0.03cm;
+           
+}
+.coo{
+ margin-top:4cm;
+  border:3px solid blue;
+    display:flex;
+    height:10cm;  
+    width:33cm;
+    box-shadow:0px 0px 15px indigo;
+    margin-left:1.5cm;   
+}
+h3{
+    color:blue;
+
+}
+p{
+    color:gray
+}
+.docum{
+    border:3px solid blue;
+        box-shadow:0px 0px 18px black; 
+            width:18cm;
+            margin-top:1cm;
+            height: 25cm;
+            margin-left: 1cm;
+           
+}
+.docume{
+   border:3px solid blue;
+        box-shadow:0px 0px 18px black; 
+               width:18cm;
+            margin-top:1cm;
+            height: 25cm;
+            margin-left: 1cm;
+           
+  
+}
+.d{
+    display: flex;
+    border:3px solid black;
+     width:34.5cm;
+     height: 28cm;
+     gap: 2cm;
+             box-shadow:0px 2px 38px gold;
+}
+.rep{
+    font-size: 25px;
+    color: blue;
+     margin-left: 22cm;
+     width: 28cm;
+    
+}
+.rep:hover{
+    color: indigo;
+    text-decoration: none;
+}
+.fr{
+   font-size: 30px;
+    color: blue; 
+    margin-left: 22cm;
+}
+.fr:hover{
+ color: indigo;
+    text-decoration: none;   
+}
+.ba{
+    display: flex;
+}
+.idi{
+    color: blue;
+    font-size: 20px;
+width: 10cm;  
+    
+}
+.bac{
+  color: blue;
+    font-size: 20px;
+    width: 10cm;  
+    border: 1px solid red;
+}
+button{
+    color:black;
+    border: 1px solid white;
+    width:9cm;
+    background-color: blueviolet;
+    box-shadow: 0px 0px 28px green;
+    border-radius:20px;
+    margin-left: 15cm;
+    height: 2cm;
+    margin-bottom: 2cm;
+    font-size: 40px;
+    transition: 4s;
+
+}
+button:hover{
+    text-decoration: none;
+    transform:translatey(-100px);
+    font-size:30px;
+    width: 10cm;
+border: 2px solid red;
+
+}
+
+
+body:hover{background-color: aliceblue;
+   
+}
